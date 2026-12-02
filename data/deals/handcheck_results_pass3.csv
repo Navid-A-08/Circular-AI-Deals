@@ -1,0 +1,6 @@
+event_id,coded_class,coded_date,check_class,check_first_report_date,agree_class,agree_date,result,evidence,checked_by
+E51,circular,2026-10-26,circular,2026-10-26,yes,yes,agree; timing set to pre_market,S-1 accepted 26 Oct 2026 09:00 ET; second coder B98 the same,assistant + blind second coder
+K34,control,2026-01-27,control,2026-01-27,yes,yes,agree,"CNBC first, Reuters premarket 27 Jan; second coder B94 the same",assistant + blind second coder
+K35,control,2026-06-22,control,2026-06-22,yes,yes,"agree (timing intraday vs unknown, same day 0)",CNBC 22 Jun; second coder B84,assistant + blind second coder
+K37,control,2026-10-26,control,2026-10-26,yes,yes,agree; size coded as the ~$75B increment (second coder used the $120.5B ceiling),S-1 accepted 26 Oct 2026 09:00 ET; second coder B87,assistant + blind second coder
+K39,excluded,2025-12-17,excluded,2025-12-17,yes,yes,agree,Hut 8 release 06:15 ET and 8-K; second coder B93,assistant + blind second coder

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+# raw price and factor files are not redistributed; code/17 and code/18 download them
+data/prices/*.csv
+!data/prices/download_log.csv
+!data/prices/shares_outstanding.csv
+data/factors/
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk

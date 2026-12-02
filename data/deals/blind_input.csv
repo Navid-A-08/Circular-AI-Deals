@@ -1,0 +1,76 @@
+blind_id,party_a,party_b,approx_quarter,topic
+B01,Anthropic,CoreWeave,2026 Q2,multi-year
+B02,SpaceX,Alphabet,2026 Q2,per month Oct to Jun for about Nvidia GPUs
+B03,Nvidia,Naver,2026 Q3,"Naver AI factory: about Nvidia Blackwell/Vera Rubin GPUs, by"
+B04,Intel,Nvidia,2025 Q3,Intel designs custom x86 CPUs for Nvidia platforms + RTX SoCs
+B05,Nvidia,Corning,2026 Q2,multiyear optical supply; new US factories
+B06,Meta,Alphabet,2025 Q3,Google Cloud years >
+B07,CoreWeave,Meta,2025 Q3,compute
+B08,Amazon,Anthropic,2024 Q1,AWS
+B09,Nvidia,OpenAI,2026 Q3,exclusive compute provider for Ohio campus
+B10,Microsoft,OpenAI,2023 Q1,Azure exclusive cloud provider
+B11,Nscale,Microsoft,2025 Q4,"about Nvidia GB300 GPUs across Texas, Portugal, UK and Norway"
+B12,Alphabet,Meta,2026 Q1,multi-year rental of Google TPUs for Meta model training
+B13,Broadcom,Anthropic,2026 Q4,Broadcom AI equipment rented to Anthropic
+B14,Amazon,OpenAI,2026 Q1,multiyear AWS partnership
+B15,Meta,Nvidia;AMD;Broadcom,2026 Q4,Meta buys Nvidia Vera Rubin systems / AMD GPUs / Broadcom custom chips
+B16,Nvidia,Poolside,2025 Q4,part of the round funds Poolside purchases of Nvidia GB300 systems
+B17,Meta,Nebius,2026 Q1,firm + up to backstopped capacity
+B18,Core Scientific,CoreWeave,2025 Q1,"~ at Denton, TX, about"
+B19,Anthropic,Amazon,2023 Q3,AWS primary cloud + Trainium/Inferentia
+B20,Dell Technologies,xAI,2025 Q1,"more than of AI servers with Nvidia GB200, delivery in"
+B21,Core Scientific,CoreWeave,2024 Q3,"~ of HPC hosting, -year, about"
+B22,Applied Digital,CoreWeave,2025 Q2,year leases
+B23,Oracle,AMD,2025 Q4,MI450 GPUs
+B24,Nebius,Nvidia,2026 Q1,Nebius deploys > of Nvidia-based AI factories by
+B25,Alphabet,Anthropic,2023 Q4,Google Cloud multiyear contract >
+B26,Core Scientific,CoreWeave,2024 Q4,"~ of HPC hosting, -year, about"
+B27,Nvidia,CoreWeave,2026 Q1,CoreWeave builds > of AI factories on Nvidia platforms
+B28,Lumentum,Nvidia,2026 Q1,purchase commitments + capacity rights
+B29,Broadcom,Anthropic,2026 Q4,Anthropic five-year TPU capacity lease commitment
+B30,Fluidstack,TeraWulf,2025 Q3,Fluidstack leases
+B31,OpenAI,Nvidia,2026 Q3,OpenAI Nvidia systems
+B32,AMD,Anthropic,2026 Q3,up to of MI450 GPUs
+B33,Anthropic,Amazon,2024 Q4,AWS primary training partner; Trainium
+B34,OpenAI,CoreWeave,2025 Q1,year compute
+B35,Microsoft,G42,2024 Q2,G42 moves AI apps and data platform to Azure
+B36,Core Scientific,CoreWeave,2024 Q2,"~ of HPC hosting, -year, about"
+B37,Broadcom,Anthropic,2026 Q2,Broadcom-built TPUs leased to Anthropic via SPV
+B38,OpenAI,AMD,2025 Q4,of AMD Instinct GPUs
+B39,Nebius Group,Reflection AI,2026 Q3,more than of Nvidia GB300 capacity through
+B40,Anthropic,Alphabet,2025 Q4,up to TPUs
+B41,Nokia,Nvidia,2025 Q4,AI-RAN partnership; Nokia switching/optics in Nvidia AI infrastructure
+B42,Meta,AMD,2026 Q1,up to of AMD GPUs/CPUs over years
+B43,SpaceX (xAI),Anthropic,2026 Q2,/month
+B44,OpenAI,Microsoft,2025 Q4,OpenAI commits incremental Azure
+B45,DataVolt,Super Micro Computer,2025 Q2,GPU platforms and rack systems for AI campuses in Saudi Arabia and the US; minim
+B46,Lambda,Microsoft,2025 Q4,multi-year deployment of tens of thousands of Nvidia GPUs incl. GB300 NVL72
+B47,AMD,Humain,2025 Q2,AMD and Humain: up to to deploy of AI compute over five years
+B48,Nvidia,IREN,2026 Q2,IREN deploys Nvidia DSX infrastructure
+B49,CoreWeave,Applied Digital,2025 Q3,"Building lease, , ~years, about"
+B50,Nebius,Microsoft,2025 Q3,GPU capacity over years
+B51,OpenAI,Broadcom,2025 Q4,custom accelerators
+B52,X Corp (xAI),Hewlett Packard Enterprise,2025 Q1,more than of AI-optimised servers; agreement reached late
+B53,Marvell,Nvidia,2026 Q1,Marvell joins NVLink Fusion; silicon photonics
+B54,OpenAI,Amazon,2025 Q4,over years
+B55,IREN,Microsoft,2025 Q4,GPU cloud years
+B56,Meta,CoreWeave,2026 Q2,through
+B57,OpenAI,Oracle,2025 Q1,Stargate data centers built/operated by Oracle
+B58,CoreWeave,Core Scientific,2024 Q2,"about of HPC hosting, -year terms, over cumulative revenue"
+B59,Anthropic,Alphabet,2025 Q1,Google Cloud
+B60,CoreWeave,Nvidia,2025 Q3,order + obligation to buy unsold capacity to
+B61,Oracle,OpenAI,2025 Q3,over years
+B62,Meta,Oracle,2025 Q3,~ cloud
+B63,Nvidia,Meta,2026 Q1,millions of Blackwell/Rubin GPUs
+B64,Anthropic,Microsoft;Nvidia,2025 Q4,Anthropic Azure + up to Nvidia systems
+B65,Nvidia,Coherent,2026 Q1,purchase commitments + capacity rights
+B66,xAI,Nvidia,2025 Q4,SPV buys Nvidia processors leased to xAI
+B67,Synopsys,Nvidia,2025 Q4,expanded partnership
+B68,CoreWeave,OpenAI,2025 Q2,up to
+B69,OpenAI,Nvidia,2025 Q3,at least of Nvidia systems
+B70,Amazon,Cipher Mining,2025 Q4,year lease
+B71,Nvidia,OpenAI,2026 Q1,OpenAI deploys Nvidia systems
+B72,Cipher Mining,Fluidstack,2025 Q3,Fluidstack leases
+B73,CoreWeave,OpenAI,2025 Q3,contract
+B74,Nebius Group,Meta,2025 Q4,about of AI infrastructure over five years
+B75,Nvidia,Safe Superintelligence,2026 Q3,Vera Rubin platform access

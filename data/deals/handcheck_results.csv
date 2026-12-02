@@ -1,0 +1,16 @@
+event_id,coded_class,coded_date,check_class,check_first_report_date,check_timing,agree_class,agree_date,result,evidence,checked_by
+E06,circular,2024-11-22,circular,2024-11-22,intraday,yes,yes,agree,"Amazon and Anthropic releases 22 Nov 2024; The Information 7 Nov 2024 reported talks with no amount, so R6 keeps the announcement date",assistant
+E09,circular,2025-09-15,circular,2025-09-15,pre_market,yes,yes,agree,"CoreWeave 8-K (Item 1.01) accepted 15 Sep 2025 12:59 UTC = 08:59 ET",assistant
+E16,circular,2025-10-28,circular,2025-10-28,intraday,yes,yes,corrected,"Supplier/buyer roles reversed: Nvidia supplies ARC-Pro AI-RAN computers to Nokia (Nvidia/Nokia releases 28 Oct 2025; Bloomberg). Nvidia is the supplier side",assistant
+E21,circular,2026-02-27,circular,2026-02-19 (after close; day 0 = 20 Feb),after_close,yes,no,corrected,"FT 19 Feb 2026: Nvidia close to finalising $30B; Reuters 20 Feb. R6 day 0 = 20 Feb, as the preregistration itself states",assistant
+E24,circular,2026-03-02,circular,2026-03-02,pre_market,yes,yes,agree,"Nvidia/Coherent releases Mon 2 Mar 2026; Reuters: shares moved in early trading after the announcement",assistant
+E25,circular,2026-03-11,circular,2026-03-11,pre_market,yes,yes,agree (timing fixed),"Nebius 6-K accepted 11 Mar 2026 12:15 UTC = 08:15 ET; joint release on private placement and partnership",assistant
+E26,circular,2026-03-31,ambiguous,2026-03-31,unknown,no,yes,corrected,"Marvell 8-K ex. 99.1: NVLink Fusion ecosystem collaboration plus $2B Nvidia investment, but no purchase or supply commitment between the two firms",assistant
+E27,circular,2026-05-06,circular,2026-05-06,unknown,yes,yes,agree,"Nvidia/Corning partnership at Corning investor event 6 May 2026: $500M pre-funded warrants plus warrants up to $3.2B total; Corning supplies optical connectivity",assistant
+E36,ambiguous,2025-01-21,ambiguous,2025-01-21,intraday,yes,yes,agree,"CBS News report 21 Jan 2025 during trading; White House announcement that afternoon",assistant
+E41,circular,2026-10-01,circular,2026-10-01,pre_market,yes,yes,agree,"Reuters 1 Oct 2026 from Anthropic's IPO prospectus; Broadcom 10-Q (10 Sep) did not name the customer",assistant
+K06,control,2025-11-03,control,2025-11-03,pre_market,yes,yes,agree,"AWS/OpenAI releases 3 Nov 2025; CNBC 09:23 ET",assistant
+K09,control,2025-08-21,control,2025-08-21,intraday,yes,yes,agree,"The Information 21 Aug 2025; Reuters confirmation same day",assistant
+K12,ambiguous,2025-05-13,ambiguous,2025-05-13,intraday,yes,yes,agree,"AMD release 13 May 2025: joint $10B collaboration (JV-like, R4)",assistant
+K14,control,2026-03-16,control,2026-03-16,pre_market,yes,yes,agree (timing fixed),"Nebius 6-K accepted 16 Mar 2026 10:18 UTC = 06:18 ET",assistant
+K32,control,2026-07-14,control,2026-07-14,intraday,yes,yes,agree,"Reflection statement and Bloomberg report 14 Jul 2026 (~11:00 ET)",assistant

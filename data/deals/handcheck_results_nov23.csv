@@ -1,0 +1,8 @@
+event_id,coded_class,coded_date,check,result,evidence,checked_by
+E53,circular,2026-09-11 after_close (day 0 2026-09-14),first report and amount,agree,Reuters 11 Sep 2026 23:35 UTC (via Bloomberg Government); S-1/A 10 Nov 2026 confirms $10.0B; Al Jazeera 19 Nov: $10B in addition to Nov 2025,assistant (not blind)
+E54,circular,2026-11-10,amount and new-vs-existing,agree,S-1/A 10 Nov 2026 per FourWeekMBA and Let's Data Science; Broadcom $1.0B new; leases ~$161.2B,assistant (not blind)
+E55,circular,2026-11-10,new-vs-existing,open,Secondary sources call it new; filing text not read directly; may count against the up-to-$5B commitment (E17),assistant (not blind); for author
+K49,ambiguous,2026-11-10,commercial leg,agree,No stated Micron-Anthropic commitment in the filing (FourWeekMBA table),assistant (not blind)
+K50,ambiguous,2026-11-10,commercial leg,agree,"No stated TSMC-Anthropic commitment; TSMC board approval 10 Nov 2026 (Reuters, WSJ)",assistant (not blind)
+E45 note,circular,2026-04-24,placement = acceleration,agree,"Google note purchase agreement (S-1 exhibit 4.5), IPO acceleration option up to $10B counts against later draws",assistant (not blind)
+E30 note,circular,2026-07-22,placement = acceleration,agree,S-1/A: AMD $2.5B counts against its $5.0B commitment,assistant (not blind)

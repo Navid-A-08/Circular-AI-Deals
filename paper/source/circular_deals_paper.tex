@@ -1,0 +1,263 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\captionsetup{font=small,labelfont=bf}
+\setlist{itemsep=2pt,topsep=3pt}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape Paying for Your Own Demand?}
+\fancyhead[R]{\small\itshape Navid Abdollahzadeh}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\setlength{\headheight}{14pt}
+\input{numbers.tex}
+\newcommand{\pp}{\,pp}
+\makeatletter\newcommand{\tabinput}[1]{\@@input #1 }\makeatother % \input inside tabular
+
+\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+\vspace*{0.6cm}
+\begin{center}
+{\LARGE\bfseries Paying for Your Own Demand?\par}
+\vspace{6pt}
+{\Large Circular AI Deals and Stock Prices\par}
+\vspace{18pt}
+\rule{0.55\textwidth}{0.4pt}\par
+\vspace{14pt}
+{\large Navid Abdollahzadeh\par}
+\vspace{4pt}
+{\normalsize Working paper \textperiodcentered{} December 2026\par}
+\vspace{14pt}
+\rule{0.55\textwidth}{0.4pt}\par
+\end{center}
+\vspace{1.0cm}
+\begin{center}
+\begin{minipage}{0.86\textwidth}
+\begin{center}{\bfseries Abstract}\end{center}
+\vspace{2pt}
+\small
+Between 2023 and 2026, the firms that sell the inputs of artificial intelligence --- chips, cloud capacity and data-center space --- increasingly financed their own customers through equity stakes, warrants, loans, guarantees and residual-value support. Such ``circular'' deals raise an old question: does the stock market treat self-financed demand as locked-in revenue or discount it? I build a deal database of \Ndeals{} AI deals from primary sources, classify each one before downloading any price, and test a preregistered set of hypotheses. Suppliers' cumulative abnormal returns over the three days around circular deals are \Bone{} percentage points lower than around comparable supply deals without a financing leg, but the difference is not statistically significant (randomization $p=\Pone$; 95\% interval \CIone{}\pp). The interval rules out a circular premium above about \CIhi{}\pp. Four secondary hypotheses --- a change in pricing after circular financing became a public concern in October 2025, losses of circular-exposed firms in the October 2026 AI drawdown and on days of negative financing news, and effects on rivals --- are not significant after a Holm correction. Much of the gap between circular and control deals comes from a few deals in which the buyer financed the supplier's build-out, which the preregistered rules classify as controls.
+
+\vspace{12pt}
+\noindent\textbf{Keywords:} circular deals; vendor financing; artificial intelligence; event studies; stock returns; preregistration; AI infrastructure.
+
+\vspace{6pt}
+\noindent\textbf{JEL classification:} G14, G32, L14, O33.
+\end{minipage}
+\end{center}
+\vfill
+\begin{center}
+\footnotesize DOI: \href{https://doi.org/10.5281/zenodo.24745416}{10.5281/zenodo.24745416}\\[2pt]
+Preregistration: \href{https://doi.org/10.5281/zenodo.23888502}{10.5281/zenodo.23888502} (v1.0), \href{https://doi.org/10.5281/zenodo.24189221}{10.5281/zenodo.24189221} (v1.1)\\[2pt]
+Deal database, code and results: \url{https://github.com/Navid-A-08/Circular-AI-Deals}
+\end{center}
+\end{titlepage}
+
+\section{Introduction}
+
+The AI build-out of 2023--2026 was financed in an unusual way. The firms whose revenue depended on it most --- Nvidia, AMD, Broadcom, Microsoft, Alphabet, Amazon and the new ``neocloud'' providers --- often took a financing position in the customers that bought from them. Nvidia invested in OpenAI, xAI and CoreWeave while selling them chips; AMD gave OpenAI warrants on its own shares as part of a supply agreement; Broadcom guaranteed debt that paid for chips leased to Anthropic; cloud providers took equity in the model developers that committed to buy their capacity. From October 2025, financial journalists and analysts described these arrangements as ``circular'' and asked whether the revenue they promised was as good as revenue from an arm's-length buyer.
+
+Theory points both ways. Equity ties between firms that trade with each other can make a commercial relationship more credible and raise both firms' values \citep{allen2000corporate}: a supplier that invests in its customer signals confidence in the customer's demand and secures a long relationship. Against this, revenue that a supplier finances itself is only as good as the customer's ability to repay, and the supplier carries the credit risk twice --- as creditor or shareholder and as seller. The experience of telecom equipment makers that financed their customers in the late 1990s is the usual cautionary example.
+
+This paper asks whether the stock market priced circular AI deals differently from ordinary AI supply deals of similar size. I build a database of AI deals between January 2023 and November 2026 from company releases, SEC filings and reports by major outlets, classify each deal as circular or not by the definition of \citet{frost2026bis}, extended to loans and guarantees, and date the first credible report of each deal. The classification, dates and exclusions were fixed and frozen before any price was downloaded, and the hypotheses, tests and interpretation rules were preregistered.
+
+The answer is a null result with a confidence interval. Around circular deals, suppliers' cumulative abnormal returns are \Bone{} percentage points lower than around control deals, after adjusting for deal size, with a 95\% interval from \CIlo{} to \CIhi{} points. The data therefore rule out a circular premium larger than about three points, but not a moderate discount. None of the four secondary hypotheses is significant after correcting for multiple testing. The strongest secondary pattern, a relative improvement of circular deals after October 2025, rests largely on four 2024 deals in which a buyer funded its supplier's build-out.
+
+The paper contributes in three ways. It provides a classified database of the AI financing deals of the period, with the source and date of each deal's first report. It gives an estimate, with honest uncertainty, of how the market priced vendor financing in the largest industrial build-out of the decade. And it shows a fully preregistered, blind-construction event study in a setting where the temptation to search for a narrative in hindsight is strong.
+
+\section{Hypotheses}
+
+All hypotheses, tests and interpretation rules are those of the preregistration (version 1.0, 2 November 2026; version 1.1 with Amendments 1--3, 13 November 2026). The primary hypothesis is:
+
+\begin{itemize}
+\item[\textbf{H1}] The cumulative abnormal return (CAR) of the supplier around circular deals differs from that around control deals of similar size (two-sided).
+\end{itemize}
+
+\noindent Four secondary hypotheses are tested with a Holm correction at a family-wise level of 5\%:
+\begin{itemize}
+\item[\textbf{H2}] The difference in H1 changed after 8 October 2025, the first trading day after Bloomberg's feature on circular AI deals.
+\item[\textbf{H3}] Firms party to more circular deals had lower abnormal returns in the AI drawdown of 7--30 October 2026.
+\item[\textbf{H4}] Firms party to more circular deals had lower abnormal returns on days of negative news about a specific AI financing arrangement.
+\item[\textbf{H5}] The direct rivals of the supplier react differently to circular deals than to control deals.
+\end{itemize}
+
+\section{Data}
+
+\subsection{Deal database}
+
+An AI deal is a publicly reported agreement in which at least one party is an AI firm (chips, memory, networking, data centers, cloud or models) and at least one party is listed in the United States. A deal has a \emph{commercial leg} if one party buys, leases or rents the other's products or capacity, and a \emph{financing leg} if, between the same two parties, there is an equity investment, warrants or options, a loan or convertible, a guarantee, residual-value support or a purchase of new shares. A deal is \emph{circular} if it has both legs between the same two parties within 24 months, and a \emph{control} if it has a commercial leg and no financing leg. Deals whose counterparty is unnamed or whose commercial leg is only a ``partnership'' are \emph{ambiguous}; power-supply deals, deals with no listed party and deals outside the period are \emph{excluded}. A deal enters the main sample if its largest disclosed leg is at least \$1 billion.
+
+The supplier side is the party whose revenue the commercial leg promises; the buyer side is the other party. For each deal, the event date is the first credible report that the parties have agreed, or are close to agreeing, on specific terms: a company announcement, an SEC filing, or a report by Reuters, Bloomberg, the \emph{Wall Street Journal}, the \emph{Financial Times}, CNBC, \emph{The Information} or the \emph{New York Times}. Day 0 is the same trading day if the report came before 16:00 New York time and the next trading day otherwise.
+
+The database was built in several passes between 2 and 30 November 2026: an initial pass from public deal lists checked against primary sources, a hand check of a random 20\% of events, a completeness sweep, an independent blind second coding of every event, and three sweeps of later news. Every change is logged with its reason. Table~\ref{tab:sample} gives the final classification. Figure~\ref{fig:deals} shows how the deals cluster in 2025 and 2026.
+
+\begin{table}[t]\centering\small
+\begin{threeparttable}
+\caption{Deals in the database, by year of first report}\label{tab:sample}
+\begin{tabular}{lrrrrr}\toprule
+\tabinput{tab_sample.tex}
+\bottomrule\end{tabular}
+\begin{tablenotes}\footnotesize
+\item Frozen on 30 November 2026. Circular: commercial and financing leg between the same two parties within 24 months. Control: commercial leg only. Ambiguous and excluded deals do not enter the main tests.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{figure}[t]\centering
+\includegraphics[width=.9\textwidth]{fig_deals.pdf}
+\caption{AI deals by half-year of first report and class. The dotted line marks 8 October 2025, the break date of H2.}\label{fig:deals}
+\end{figure}
+
+\subsection{Firm-events and prices}
+
+Each deal yields one firm-event for each listed party. Following the preregistration, deals of the same firm on the same side within three trading days of each other are merged into one firm-event, classified as circular if either deal is circular; \Merged{} firm-events are merges. A firm-event is dropped if the first trading day after the firm's own quarterly results falls inside the event window (dates from 8-K Item~2.02 filings). The main sample has \Nmain{} supplier-side firm-events: \Ncirc{} circular and \Nctrl{} control. The circular deals are larger (median largest leg \$10 billion against \$5.7 billion) and more concentrated: Nvidia, Broadcom, Alphabet, Microsoft and Amazon account for most circular supplier events, while the controls include neoclouds, data-center operators and server makers.
+
+Daily prices come from the Yahoo Finance chart API, downloaded on 2 December 2026, after the freeze. Factor returns come from Kenneth French's data library and shares outstanding from SEC XBRL filings.
+
+\section{Method}
+
+Returns are $r_t=\ln(P_t/P_{t-1})$ from adjusted closing prices. The abnormal return is $AR_t=r_t-(\hat\alpha+\hat\beta\, r_{QQQ,t})$, with $\alpha$ and $\beta$ estimated over trading days $[-250,-31]$; for firms with fewer than 120 days of history, $\alpha=0$ and $\beta=1$. The main window is $[-1,+1]$, extended to day $+1$ of the last deal for merged firm-events \citep{mackinlay1997event}.
+
+For supplier-side firm-events, H1 tests $b$ in
+\begin{equation}
+CAR_i=a+b\,\text{Circular}_i+c\,\ln(\text{deal value}_i)+e_i .
+\end{equation}
+Many events share dates, which biases conventional standard errors \citep{kolari2010event}; a power simulation in the preregistration found that date-clustered standard errors over-reject. The $p$-value of H1 is therefore from a randomization test that permutes the circular label within the periods before and after 8 October 2025 (9,999 draws), and the 95\% interval is obtained by inverting that test \citep{imbens2015causal}. Date-clustered standard errors are reported alongside.
+
+H2 adds $\text{Post}_i$ and $\text{Circular}_i\times\text{Post}_i$ and tests the interaction with a restricted wild cluster bootstrap clustered by event date, with Webb weights \citep{cameron2008bootstrap,webb2023reworking}. H3 regresses each firm's CAR from the close of 6 October to the close of 30 October 2026 (market model over the previous 250 days, the firm's own earnings days set to zero) on $\ln(1+\text{circular deals})$, controlling for $\ln(1+\text{control deals})$, beta, log dollar volume and the April--September return, with a randomization test that permutes exposure across firms. H4 runs the same regression on abnormal returns on the seven news days of the preregistered list, with day fixed effects and a wild cluster bootstrap by firm. H5 compares the mean CAR of the supplier's preregistered rivals around circular and control deals with a stratified randomization test. The four $p$-values are adjusted by \citet{holm1979simple}.
+
+\section{Results}
+
+\subsection{Primary hypothesis}
+
+Over the three days around a deal, suppliers gained on average \MeanCirc\% around circular deals and \MeanCtrl\% around control deals (Figure~\ref{fig:cars}). Controlling for deal size, the difference is $b=\Bone$ percentage points (Table~\ref{tab:main}). It is not significant: the randomization $p$-value is \Pone{}, and the date-clustered standard error of \SEcl{} points gives $p=\Pcl{}$. The 95\% interval runs from \CIlo{} to \CIhi{} points.
+
+Under the preregistered interpretation rules, this is a null result reported with its interval. The data rule out a circular premium larger than about \CIhi{} points, so the view that the market rewarded circular deals as locked-in demand finds no support. They do not rule out a discount of up to about nine points. Applied to the median market value of the circular suppliers (\$\Mcap{} trillion), the point estimate corresponds to about \$\Dollar{} billion, but it is too imprecise to be read as a loss in value.
+
+\begin{figure}[t]\centering
+\includegraphics[width=.9\textwidth]{fig_cars.pdf}
+\caption{Suppliers' CAR[$-1$, $+1$] around circular and control deals, before and after 8 October 2025. Bars show means. Open circles mark Core Scientific's 2024 deals with CoreWeave, in which the buyer funded the supplier's site build-out (a control under the preregistered rules).}\label{fig:cars}
+\end{figure}
+
+\begin{table}[t]\centering\small
+\begin{threeparttable}
+\caption{Preregistered tests}\label{tab:main}
+\begin{tabular}{p{8.4cm}rrr}\toprule
+Test & Estimate (pp) & $p$ & Holm $p$ \\ \midrule
+\textbf{H1} Circular $-$ control, supplier CAR[$-1$, $+1$] & \Bone & \Pone & --- \\
+\quad 95\% interval (randomization inversion) & \CIone & & \\
+\quad Date-clustered s.e. & \SEcl & \Pcl & \\ \midrule
+\textbf{H2} Circular $\times$ Post (8 Oct 2025) & \Btwo & \Ptwo & \Holmtwo \\
+\quad Circular $-$ control before / after & \Bpre{} / \Bpost & & \\
+\textbf{H3} October 2026 drawdown, per log unit of circular deals & \Bthree & \Pthree & 1.00 \\
+\textbf{H4} Negative financing news days, per log unit & \Bfour & \Pfour & 1.00 \\
+\textbf{H5} Rivals' CAR, circular $-$ control & \Bfive & \Pfive & 1.00 \\
+\bottomrule\end{tabular}
+\begin{tablenotes}\footnotesize
+\item H1: \Nmain{} supplier-side firm-events (\Ncirc{} circular, \Nctrl{} control), randomization test with 9,999 draws stratified by period. H2: restricted wild cluster bootstrap by event date (Webb weights). H3: \Nthree{} firms, randomization test. H4: \Nfour{} firm-days on \Dfour{} news days, wild cluster bootstrap by firm. H5: \Nfivec{} circular and \Nfivek{} control events with rivals. Holm correction across H2--H5.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Secondary hypotheses}
+
+\textbf{H2.} Before October 2025, circular deals earned \Bpre{} points less than controls; afterwards, \Bpost{} points more. The interaction of \Btwo{} points has $p=\Ptwo{}$ and a Holm-adjusted $p$ of \Holmtwo{}. The sign is the opposite of what the public worry about circular financing would suggest. Figure~\ref{fig:cars} shows why the estimate should be read with care: the early control group is small and includes four deals in which CoreWeave funded the build-out of Core Scientific's sites, on which Core Scientific's shares rose by between 6 and 38\%.
+
+\textbf{H3.} Between 6 and 30 October 2026, the firms in the database fell on average by \MeanThree\% relative to the market model. Firms party to more circular deals did not fall more: the exposure coefficient is \Bthree{} points per log unit ($p=\Pthree$; Figure~\ref{fig:h3}).
+
+\textbf{H4.} On the seven days of negative news about specific AI financing arrangements, the abnormal return does not vary with circular exposure (\Bfour{} points per log unit, $p=\Pfour$).
+
+\textbf{H5.} Rivals' CARs are close to zero around both kinds of deal, and the difference is \Bfive{} points ($p=\Pfive$).
+
+\begin{figure}[t]\centering
+\includegraphics[width=.6\textwidth]{fig_h3.pdf}
+\caption{Firms' CAR from 7 to 30 October 2026 against the number of circular deals they were party to by 30 September 2026.}\label{fig:h3}
+\end{figure}
+
+\subsection{Checks}
+
+Table~\ref{tab:checks} reports the preregistered checks. The returns before circular deals show no leak (CAR[$-5$, $-2$] averages \LeakMean\% with a standard error of \LeakSE), and moving every event 30 trading days earlier gives an estimate near zero ($p=\PPlac$). Under the preregistered rule, the main result is therefore not fragile.
+
+The estimate stays negative and non-significant across the alternatives: the official announcement date, the windows [0] and [0, +5], the semiconductor benchmark, the Fama--French five factors with momentum \citep{fama2015five,carhart1997persistence}, market-adjusted returns and the three robustness measures of the deal definition. It is largest, and closest to significance, when only equity stakes count as financing (\BBis{} points, $p=\PBis$) and when only vendor-financed circular deals are compared with controls (\BVendor{} points, $p=\PVendor$). Merging only deals announced on the same day, as the pre-freeze counts did, gives \BSameday{} points ($p=\PSameday$).
+
+One check changes the picture. Dropping the five controls in which the buyer prepaid the supplier or funded its build-out --- Core Scientific's four deals with CoreWeave and IREN's prepaid contract with Microsoft --- moves the estimate to \BPrepay{} points ($p=\PPrepay$). The preregistration treats such payment terms as part of the commercial leg, not as financing, and that rule stands for the main test. But the check shows that the negative point estimate comes from deals in which money flowed from buyer to supplier, not from a discount on deals in which the supplier financed the buyer.
+
+\begin{table}[p]\centering\footnotesize
+\begin{threeparttable}
+\caption{Checks of H1, H2 and H4 (not hypothesis tests)}\label{tab:checks}
+\begin{tabular}{p{7.6cm}rrrr}\toprule
+Variant of H1 & $n$ (circ/ctrl) & $b$ (pp) & $p$ & 95\% interval \\ \midrule
+\tabinput{tab_checks.tex}
+\midrule
+Variant of H2 / H4 & & Estimate (pp) & $p$ & \\ \midrule
+\tabinput{tab_checks2.tex}
+\bottomrule\end{tabular}
+\begin{tablenotes}\footnotesize
+\item $p$-values for H1 variants from stratified randomization tests (9,999 draws), for H2 and H4 variants from wild cluster bootstraps. The break dates of 23 September and 23 October 2025 are preregistered alternatives. ``R15'' refers to the coding rule for partnerships without a stated purchase, lease or rental.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\section{Discussion}
+
+The main finding is negative: there is no evidence that the market paid a premium for circular deals, and the evidence for a discount is weak and depends on how a handful of deals in which buyers financed suppliers are classified. Three features of the setting limit what the data can say.
+
+First, the sample is small. With \Ncirc{} circular and \Nctrl{} control events, the preregistered power simulation put the minimum detectable difference at about four to five percentage points; the interval obtained is wider than that, because returns around these deals are very dispersed --- from $-$19\% to +38\% for the controls.
+
+Second, the two groups differ in more than their financing. Circular suppliers are mostly the largest firms in the market, for which even a large deal is a small part of value, while many controls are small data-center operators and neoclouds for which one contract can double expected revenue. Controlling for deal size does not remove this difference; the comparison is between deal types as they occurred, not a controlled experiment.
+
+Third, the period after October 2025 was dense with news about the same firms, including the resignation of Nvidia's chief executive on 12 November 2026 and his reinstatement on 23 November. No event falls on those days, but such shocks add noise to every window around them. H3 and H4 are cross-sectional associations: exposure to circular deals may stand for other features of the firms, and the paper does not read them causally.
+
+A methodological point deserves mention. The deal database was coded by an AI assistant working for the author, and the second, blind coding pass was done by separate instances of the same kind of model; the hand check of a random 20\% of events was also done by the assistant. These are deviations from the preregistered plan of independent human coding, and they are disclosed in the amendments. The classification and dating rules are public and the database names the source and date of each deal's first report, so the coding can be checked and redone independently.
+
+\section{Conclusion}
+
+Circular financing was one of the defining features of the AI build-out of 2023--2026. In a preregistered event study with blind construction of the deal database, I find that the market did not reward circular deals more than comparable supply deals, and that the point estimate of a discount --- about three percentage points --- is not significant and depends largely on deals in which buyers financed suppliers. The data rule out a large premium; they cannot rule out a moderate discount. The deal database, code and preregistration are public, so the result can be extended as more deals and longer return horizons become available.
+
+\section*{Data, code and disclosure}
+\small
+The preregistration and its amendments are on Zenodo (DOIs above). The deal database, coding rules, verification log and all analysis code are at \url{https://github.com/Navid-A-08/Circular-AI-Deals}; Yahoo Finance price data are not redistributed, and the download script reproduces them. All analyses were run after the data freeze of 30 November 2026; the analysis script was run more than once on 2 December 2026 only to correct coding errors found while checking it, and no test, window, sample rule or variable was changed after seeing results. Implementation choices that the preregistration did not fix are listed in Appendix~\ref{app:choices}. An AI assistant (Claude, Anthropic) was used to build the database, write the code and draft the text; the author is responsible for the content.
+
+\normalsize
+\begin{thebibliography}{99}
+\bibitem[Allen and Phillips(2000)]{allen2000corporate} Allen, J.~W. and Phillips, G.~M. (2000). Corporate equity ownership, strategic alliances, and product market relationships. \emph{Journal of Finance}, 55(6):2791--2815.
+\bibitem[Cameron et~al.(2008)]{cameron2008bootstrap} Cameron, A.~C., Gelbach, J.~B., and Miller, D.~L. (2008). Bootstrap-based improvements for inference with clustered errors. \emph{Review of Economics and Statistics}, 90(3):414--427.
+\bibitem[Carhart(1997)]{carhart1997persistence} Carhart, M.~M. (1997). On persistence in mutual fund performance. \emph{Journal of Finance}, 52(1):57--82.
+\bibitem[Fama and French(2015)]{fama2015five} Fama, E.~F. and French, K.~R. (2015). A five-factor asset pricing model. \emph{Journal of Financial Economics}, 116(1):1--22.
+\bibitem[Frost et~al.(2026)]{frost2026bis} Frost, J., Kansal, R., Rishabh, K., Shreeti, V., and Zhang, L.~S.~Y. (2026). Circular relationships among AI firms. \emph{BIS Bulletin}, No.~137, 1 October. Bank for International Settlements.
+\bibitem[Holm(1979)]{holm1979simple} Holm, S. (1979). A simple sequentially rejective multiple test procedure. \emph{Scandinavian Journal of Statistics}, 6(2):65--70.
+\bibitem[Imbens and Rubin(2015)]{imbens2015causal} Imbens, G.~W. and Rubin, D.~B. (2015). \emph{Causal Inference for Statistics, Social, and Biomedical Sciences}. Cambridge University Press.
+\bibitem[Kolari and Pynn{\"o}nen(2010)]{kolari2010event} Kolari, J.~W. and Pynn{\"o}nen, S. (2010). Event study testing with cross-sectional correlation of abnormal returns. \emph{Review of Financial Studies}, 23(11):3996--4025.
+\bibitem[MacKinlay(1997)]{mackinlay1997event} MacKinlay, A.~C. (1997). Event studies in economics and finance. \emph{Journal of Economic Literature}, 35(1):13--39.
+\bibitem[Webb(2023)]{webb2023reworking} Webb, M.~D. (2023). Reworking wild bootstrap-based inference for clustered errors. \emph{Canadian Journal of Economics}, 56(3):839--858.
+\end{thebibliography}
+
+\appendix
+\section{Implementation choices not fixed in the preregistration}\label{app:choices}
+\small
+\begin{itemize}
+\item \textbf{Merged firm-events.} The window runs from day $-1$ of the first deal to day $+1$ of the last; the deal value is the sum of the deals' largest legs; the earnings rule applies to the whole window.
+\item \textbf{Post} is set by the merged firm-event's day 0; the randomization strata of H1 and H5 use the same split.
+\item \textbf{H3} uses all firms party to at least one circular or control deal of at least \$1 billion first reported by 30 September 2026, counting supplier and buyer roles. SpaceX (listed 12 June 2026) has no April--September return and drops out.
+\item \textbf{H4} uses the firms and deal counts known before each news day, with controls measured before each day (beta from days $-250$ to $-31$, dollar volume over the previous 63 trading days, return over the previous 126 trading days) and day fixed effects.
+\item \textbf{H5.} Chip suppliers (also Marvell, Qualcomm, Micron, TSMC) are matched to the preregistered chip rivals and suppliers of compute or data-center capacity to the cloud rivals; parties to the deal are not counted as rivals, and a rival is skipped when its own earnings fall in the window.
+\item \textbf{Robustness (a)} counts only equity stakes and share purchases as financing; \textbf{(c)} keeps the circular deals in which the supplier finances the buyer, including supplier-issued warrants.
+\item \textbf{Dollar effect:} market value two trading days before day 0 from closing prices and SEC shares outstanding.
+\item \textbf{Fama--French factors} end on 30 September 2026, so that check covers events up to that date.
+\end{itemize}
+\end{document}

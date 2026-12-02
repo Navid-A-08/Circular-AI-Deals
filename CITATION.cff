@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Paying for Your Own Demand? Circular AI Deals and Stock Prices"
+authors:
+  - family-names: Abdollahzadeh
+    given-names: Navid
+version: 1.0.0
+doi: 10.5281/zenodo.24745416
+date-released: 2026-12-02
+license: MIT
+repository-code: "https://github.com/Navid-A-08/Circular-AI-Deals"
+url: "https://github.com/Navid-A-08/Circular-AI-Deals"
+keywords:
+  - circular deals
+  - vendor financing
+  - artificial intelligence
+  - event study
+  - stock returns
+  - preregistration
+preferred-citation:
+  type: report
+  title: "Paying for Your Own Demand? Circular AI Deals and Stock Prices"
+  authors:
+    - family-names: Abdollahzadeh
+      given-names: Navid
+  year: 2026
+  month: 12
+  notes: "Working paper"
+  doi: 10.5281/zenodo.24745416

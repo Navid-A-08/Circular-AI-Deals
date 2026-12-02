@@ -1,0 +1,293 @@
+date,pass,event_id,field,old,new
+2026-11-02,verify_pass1,E04,status,to_verify,verified
+2026-11-02,verify_pass1,E04,report_timing,unknown,intraday
+2026-11-02,verify_pass1,E04,first_report_source,Amazon announcement,Amazon release 27 Mar 2024; Dow Jones 13:32 ET; Bloomberg 27 Mar 2024
+2026-11-02,verify_pass1,E04,coder_notes,completes E02 commitment; date from memory,Amazon completes $4B commitment with $2.75B tranche (convertible-note option exercised before end of March).
+2026-11-02,verify_pass1,E15,status,to_verify,verified
+2026-11-02,verify_pass1,E15,first_report_source,Microsoft/OpenAI announcement,"Microsoft/OpenAI joint statement 28 Oct 2025 (Tuesday morning, GeekWire); MSFT 10-Q Note 17"
+2026-11-02,verify_pass1,E15,financing_usd_bn,,135
+2026-11-02,verify_pass1,E15,coder_notes,MSFT earnings 29 Oct after close (reaction 30 Oct = day +2),"Sep 2025 non-binding MOU had no terms, so day 0 is 28 Oct under R6. MSFT earnings 29 Oct after close: first trading day after is 30 Oct (day +2), outside [-1,+1]."
+2026-11-02,verify_pass1,E18,status,to_verify,verified
+2026-11-02,verify_pass1,E18,report_timing,unknown,pre_market
+2026-11-02,verify_pass1,E18,financing_direction,buyer_finances_supplier,buyer_to_supplier
+2026-11-02,verify_pass1,E18,first_report_source,Nvidia/Synopsys announcement,"Nvidia/Synopsys joint release 1 Dec 2025 (Monday, before open); Bloomberg 16:44 UTC"
+2026-11-02,verify_pass1,E18,coder_notes,date from memory + 'December' confirmed,Nvidia (customer of Synopsys) buys $2B SNPS stock at $414.79 with multi-year engineering partnership.
+2026-11-02,verify_pass1,E18,flags,,BUYER_INVESTS_IN_SUPPLIER
+2026-11-02,verify_pass1,E30,status,to_verify,verified
+2026-11-02,verify_pass1,E30,first_report_date,2026-07-21,2026-07-22
+2026-11-02,verify_pass1,E30,report_timing,after_close,pre_market
+2026-11-02,verify_pass1,E30,first_report_source,WSJ exclusive (time to check),WSJ exclusive 22 Jul 2026 (morning ET); AMD IR release 22 Jul 2026; Reuters 22 Jul
+2026-11-02,verify_pass1,E30,commercial_usd_bn,,10
+2026-11-02,verify_pass1,E30,largest_leg_usd_bn,5,10
+2026-11-02,verify_pass1,E30,coder_notes,AMD release 22 Jul (Wed),"Up to 2 GW MI450 from H1 2027; Reuters: servers worth 'tens of billions' (coded 10, R3). AMD equity up to $5B tied to deployment milestones, no warrants. AMD Advancing AI keynote 23 Jul (day +1). AMD Q2 earnings 4 Aug (outside window)."
+2026-11-02,verify_pass1,E30,flags,VALUE_EST,VALUE_EST;CONFOUND_AMD_EVENT_DAY_PLUS1
+2026-11-02,verify_pass1,E36,status,to_verify,verified
+2026-11-02,verify_pass1,E36,report_timing,after_close,intraday
+2026-11-02,verify_pass1,E36,first_report_source,White House Stargate announcement,CBS News report 21 Jan 2025 (during trading); White House announcement same afternoon
+2026-11-02,verify_pass1,E38,status,to_verify,verified
+2026-11-02,verify_pass1,E38,first_report_date,2025-05,2025-05-15
+2026-11-02,verify_pass1,E38,first_report_source,CoreWeave CEO on CNBC (May 2025),CoreWeave 10-Q filed 15 May 2025 names OpenAI (Reuters/Bloomberg 15 May); unnamed $4B expansion on earnings call 14 May after close
+2026-11-02,verify_pass1,E38,announce_date,,2025-05-15
+2026-11-02,verify_pass1,E38,financing_leg,OpenAI holds CoreWeave stock,"OpenAI holds CoreWeave stock (about $350M received March 2025, pre-IPO)"
+2026-11-02,verify_pass1,E38,coder_notes,$4B expansion disclosed around Q1 results (14 May 2025?) -> likely earnings-excluded; date to fix,"R6: the pair is first identified on 15 May. CRWV earnings 14 May after close, so the first trading day after earnings (15 May) is day 0: excluded from the main sample by Section 5."
+2026-11-02,verify_pass1,E38,flags,EARNINGS_NEARBY,FOLLOW_ON;EARNINGS_IN_WINDOW
+2026-11-02,verify_pass1,E39,status,to_verify,verified
+2026-11-02,verify_pass1,E39,first_report_date,2026-08-??,2025-10-30
+2026-11-02,verify_pass1,E39,report_timing,unknown,intraday
+2026-11-02,verify_pass1,E39,first_report_source,report (onMSFT 26 Aug),Bloomberg 30 Oct 2025 19:22 UTC (15:22 ET); TechCrunch 30 Oct
+2026-11-02,verify_pass1,E39,financing_leg,~$7B?,Nvidia equity $0.5B rising to up to $1B in Poolside's $2B round
+2026-11-02,verify_pass1,E39,financing_usd_bn,7,1
+2026-11-02,verify_pass1,E39,commercial_leg,Poolside uses Nvidia,part of the round funds Poolside purchases of Nvidia GB300 systems
+2026-11-02,verify_pass1,E39,largest_leg_usd_bn,7,1
+2026-11-02,verify_pass1,E39,coder_notes,,"Earlier coded 2026-08 in error. Specific terms (amount, valuation) reported, so day 0 under R6. Largest leg exactly $1B (R3 boundary): drop in a robustness check."
+2026-11-02,verify_pass1,E39,flags,DATE_TO_FIX,VALUE_EST;AT_THRESHOLD
+2026-11-02,verify_pass1,E40,status,to_verify,verified
+2026-11-02,verify_pass1,E40,first_report_date,2026-??-??,2026-07-26
+2026-11-02,verify_pass1,E40,report_timing,unknown,weekend
+2026-11-02,verify_pass1,E40,first_report_source,,"Naver disclosure Mon 27 Jul 2026 08:23 KST (= Sun 26 Jul 19:23 ET); Korea Times, Financial News 27 Jul"
+2026-11-02,verify_pass1,E40,announce_date,,2026-07-27
+2026-11-02,verify_pass1,E40,buyer_ticker,,035420.KS
+2026-11-02,verify_pass1,E40,financing_leg,$1B,"Nvidia buys 7,241,564 new Naver shares (4.5%) for about $1B"
+2026-11-02,verify_pass1,E40,commercial_leg,Naver uses Nvidia,"Naver AI factory: about 100,000 Nvidia Blackwell/Vera Rubin GPUs, 200 MW by 2028 (Brookfield up to $9B financing)"
+2026-11-02,verify_pass1,E40,coder_notes,,"Agreement signed Fri 24 Jul in Santa Clara but first made public in Naver's Monday disclosure. NVDA day 0 = Mon 27 Jul 2026, same as E31/E32: merged into one NVDA firm-event under R7. Naver is not US-listed (KOSPI)."
+2026-11-02,verify_pass1,E40,flags,DATE_TO_FIX,SAME_DAY_NVDA;NON_US_COUNTERPARTY
+2026-11-02,verify_pass1,K03,status,to_verify,verified
+2026-11-02,verify_pass1,K03,first_report_source,CoreWeave 8-K,CoreWeave 8-K filed 30 Sep 2025 (agreement dated 25 Sep)
+2026-11-02,verify_pass1,K04,status,to_verify,verified
+2026-11-02,verify_pass1,K04,report_timing,unknown,pre_market
+2026-11-02,verify_pass1,K04,first_report_source,OpenAI/Broadcom announcement,OpenAI/Broadcom GlobeNewswire 13 Oct 2025 09:00 ET
+2026-11-02,verify_pass1,K04,commercial_usd_bn,,1
+2026-11-02,verify_pass1,K04,largest_leg_usd_bn,10,1
+2026-11-02,verify_pass1,K04,coder_notes,,"10 GW of OpenAI-designed accelerators and racks (term sheet signed). No dollar value disclosed; WSJ called it 'multibillion' (coded 1, R3)."
+2026-11-02,verify_pass1,K05,status,to_verify,verified
+2026-11-02,verify_pass1,K05,class,control,excluded
+2026-11-02,verify_pass1,K05,first_report_source,AMD/Oracle announcement,Oracle/AMD release 14 Oct 2025 (Oracle AI World)
+2026-11-02,verify_pass1,K05,coder_notes,may fall below $1B threshold,"50,000 MI450 GPUs from Q3 2026. No dollar value disclosed or reported, so the R3 size test cannot be met: excluded."
+2026-11-02,verify_pass1,K05,flags,VALUE_TO_FIX,R3_SIZE_UNDISCLOSED
+2026-11-02,verify_pass1,K06,status,to_verify,verified
+2026-11-02,verify_pass1,K06,report_timing,unknown,pre_market
+2026-11-02,verify_pass1,K06,first_report_source,OpenAI/AWS announcement,AWS/OpenAI release 3 Nov 2025 (Monday morning; CNBC 09:23 ET)
+2026-11-02,verify_pass1,K06,coder_notes,,"Seven-year $38B. AMZN earnings 30 Oct after close: first trading day after (31 Oct) is day -1, so AMZN firm-event is earnings-excluded."
+2026-11-02,verify_pass1,K06,flags,,SAME_DAY_AMZN
+2026-11-02,verify_pass1,K07,status,to_verify,verified
+2026-11-02,verify_pass1,K07,first_report_source,IREN/Microsoft announcement,IREN 8-K filed 3 Nov 2025 (ex. 99.1 release)
+2026-11-02,verify_pass1,K07,coder_notes,,IREN now files 8-K (not 6-K). IREN Q1 FY26 results 6 Nov (outside window).
+2026-11-02,verify_pass1,K08,status,to_verify,verified
+2026-11-02,verify_pass1,K08,first_report_source,Cipher/AWS announcement,Cipher Mining 8-K filed 3 Nov 2025 (business update with Q3 earnings release)
+2026-11-02,verify_pass1,K08,coder_notes,,CIFR announced the AWS lease in the same release as its Q3 results: CIFR firm-event earnings-excluded. AMZN side merges with K06 (R7) and is earnings-excluded.
+2026-11-02,verify_pass1,K08,flags,,SAME_DAY_AMZN;EARNINGS_SAME_RELEASE
+2026-11-02,verify_pass1,K09,status,to_verify,verified
+2026-11-02,verify_pass1,K09,report_timing,unknown,intraday
+2026-11-02,verify_pass1,K09,first_report_source,The Information / Reuters,The Information 21 Aug 2025; Reuters confirmation same day (Thursday)
+2026-11-02,verify_pass1,K09,announce_date,2025-08-21,
+2026-11-02,verify_pass1,K10,status,to_verify,verified
+2026-11-02,verify_pass1,K10,first_report_source,Applied Digital announcement,Applied Digital 8-K filed 2 Jun 2025 (lease agreements as exhibits)
+2026-11-02,verify_pass1,K11,status,to_verify,verified
+2026-11-02,verify_pass1,K11,report_timing,unknown,after_close
+2026-11-02,verify_pass1,K11,first_report_source,Bloomberg/Reuters (talks),Bloomberg 19 Sep 2025 20:19 UTC (16:19 ET); Reuters same evening
+2026-11-02,verify_pass1,K11,coder_notes,,"'In talks' on a deal of about $20B; terms 'could still change'. Coded as day 0 because a specific amount was reported (R6), so day 0 = Mon 22 Sep. No later confirmation found. Navid to confirm this reading in the hand-check."
+2026-11-02,verify_pass1,K11,flags,TALKS_ONLY,TALKS_WITH_TERMS;NOT_CONFIRMED_LATER
+2026-11-02,verify_pass1,K12,status,to_verify,verified
+2026-11-02,verify_pass1,K12,class,control,ambiguous
+2026-11-02,verify_pass1,K12,supplier,AMD;Nvidia,AMD
+2026-11-02,verify_pass1,K12,supplier_ticker,AMD;NVDA,AMD
+2026-11-02,verify_pass1,K12,first_report_source,Riyadh announcements,AMD release 13 May 2025 (Saudi-US Investment Forum); Dow Jones 12:56 ET
+2026-11-02,verify_pass1,K12,commercial_leg,AMD $10B; Nvidia 18k GB300,AMD and Humain: up to $10B to deploy 500 MW of AI compute over five years
+2026-11-02,verify_pass1,K12,coder_notes,,"Reported as a joint $10B collaboration in which both parties invest: R4 (robustness only). The Nvidia-Humain leg (18,000 GB300 first phase) has no disclosed value, so it fails R3 and is dropped. 13 May 2025 = first day of the Trump Gulf trip, the day after the US-China tariff truce."
+2026-11-02,verify_pass1,K12,flags,,JV_STRUCTURE;MACRO_CONFOUND
+2026-11-02,verify_pass1,K13,status,to_verify,verified
+2026-11-02,verify_pass1,K13,report_timing,unknown,after_close
+2026-11-02,verify_pass1,K13,first_report_source,Nvidia/Meta announcement,"Nvidia and Meta press releases after close, Tue 17 Feb 2026 (Sherwood, Invezz)"
+2026-11-02,verify_pass1,K13,commercial_usd_bn,,10
+2026-11-02,verify_pass1,K13,largest_leg_usd_bn,,10
+2026-11-02,verify_pass1,K13,coder_notes,becomes circular pair on 26 Oct 2026,"Day 0 = Wed 18 Feb 2026. 'Tens of billions' per people familiar (coded 10, R3). NVDA earnings 25 Feb (outside window). Becomes a circular pair on 26 Oct 2026 (E35); control status uses only information public on 17 Feb (R2)."
+2026-11-02,verify_pass1,K13,flags,VALUE_TO_FIX,VALUE_EST
+2026-11-02,verify_pass1,K17,status,to_verify,verified
+2026-11-02,verify_pass1,K17,class,control,excluded
+2026-11-02,verify_pass1,K17,supplier_ticker,SPCX?,
+2026-11-02,verify_pass1,K17,first_report_date,2026-05-20,2026-05-06
+2026-11-02,verify_pass1,K17,first_report_source,Axios/TechCrunch,"SpaceX/Anthropic compute partnership announced early May 2026; price ($1.25B/month to May 2029) in SpaceX S-1, 20 May 2026"
+2026-11-02,verify_pass1,K17,coder_notes,check SpaceX listing date,"Neither party was US-listed on the event date (SpaceX IPO June 2026; Anthropic private), so R1 fails. Exact May announcement date not needed. Excluded."
+2026-11-02,verify_pass1,K17,flags,LISTING_TO_CHECK,NO_LISTED_PARTY
+2026-11-02,verify_pass1,E41,status,to_verify,verified
+2026-11-02,verify_pass1,E41,first_report_date,2026-10-01?,2026-10-01
+2026-11-02,verify_pass1,E41,report_timing,unknown,pre_market
+2026-11-02,verify_pass1,E41,first_report_source,Reuters citing Anthropic prospectus (Broadcom to lend Anthropic up to $42B in convertible notes),"Reuters 1 Oct 2026 (Echo Wang, Milana Vinn, Max Cherney), from Anthropic IPO prospectus"
+2026-11-02,verify_pass1,E41,financing_leg,up to $42B loan via notes convertible into Anthropic shares,up to $42B convertible notes from Broadcom; proceeds only for TPU lease obligations
+2026-11-02,verify_pass1,E41,commercial_leg,Broadcom XPUs for Anthropic,Anthropic five-year TPU capacity lease commitment (Broadcom-built TPUs)
+2026-11-02,verify_pass1,E41,commercial_usd_bn,,125.2
+2026-11-02,verify_pass1,E41,largest_leg_usd_bn,42,125.2
+2026-11-02,verify_pass1,E41,coder_notes,reported in a 27 Oct 2026 article; confirm date and source,"Broadcom 10-Q (10 Sep 2026) described the facility without naming the customer, so it is not day 0 under R6. AVGO Q3 earnings 2 Sep (outside window)."
+2026-11-02,verify_pass1,E41,flags,DATE_TO_FIX,FOLLOW_ON;PARTIAL_DISCLOSURE_EARLIER
+2026-11-02,add_events_pass1,K20,NEW_ROW,,control
+2026-11-02,add_events_pass1,K21,NEW_ROW,,control
+2026-11-02,add_events_pass1,K22,NEW_ROW,,control
+2026-11-02,add_events_pass1,K23,NEW_ROW,,control
+2026-11-02,add_events_pass1,K24,NEW_ROW,,control
+2026-11-02,add_events_pass1,K25,NEW_ROW,,control
+2026-11-02,add_events_pass1,K26,NEW_ROW,,control
+2026-11-02,add_events_pass1,K27,NEW_ROW,,control
+2026-11-02,add_events_pass1,K28,NEW_ROW,,control
+2026-11-02,add_events_pass1,K29,NEW_ROW,,control
+2026-11-02,add_events_pass1,K30,NEW_ROW,,control
+2026-11-02,add_events_pass1,K31,NEW_ROW,,control
+2026-11-02,add_events_pass1,K32,NEW_ROW,,control
+2026-11-02,add_events_pass1,E42,NEW_ROW,,circular
+2026-11-02,add_events_pass1,E43,NEW_ROW,,circular
+2026-11-02,add_events_pass1,K10,class,control,circular
+2026-11-02,add_events_pass1,K10,financing_leg,none,"warrant for up to 13,062,521 APLD shares at $7.19 issued to CoreWeave (28 May 2025)"
+2026-11-02,add_events_pass1,K10,financing_direction,none,supplier_to_buyer
+2026-11-02,add_events_pass1,K10,flags,,RECLASSIFIED_FROM_CONTROL
+2026-11-02,add_events_pass1,K10,coder_notes,,"The 8-K filed 2 Jun 2025 discloses a warrant issued to CoreWeave with the two leases (ex. 4.1), so the event is circular under R2. Event id kept for the audit trail."
+2026-11-02,add_events_pass1,K07,flags,,BUYER_PREPAYMENT;SAME_DAY_MSFT
+2026-11-02,add_events_pass1,K02,flags,EARNINGS_NEARBY,EARNINGS_NEARBY;JV_LINKED_PAIR
+2026-11-02,patch_pass2,E43,class,circular,control
+2026-11-02,patch_pass2,E43,financing_leg,Google has held SpaceX equity since its 2015 investment,none within 24 months (Google's SpaceX stake dates from 2015)
+2026-11-02,patch_pass2,E43,financing_direction,buyer_to_supplier,
+2026-11-02,patch_pass2,E43,coder_notes,"Circular under R2 as written (the pair already had an equity link), but the stake is a 2015 venture investment unrelated to this purchase: drop in a robustness check. SpaceX was not yet listed on the event date, so only the GOOGL firm-event exists.","Section 3 counts a financing leg only if reported within 24 months of the commercial leg; Google's 2015 SpaceX stake is older, so this is a control deal (event id kept for the audit trail). SpaceX was not yet listed on the event date, so only the GOOGL firm-event exists. Robustness: drop."
+2026-11-02,patch_pass2,K05,class,excluded,control
+2026-11-02,patch_pass2,K05,coder_notes,"50,000 MI450 GPUs from Q3 2026. No dollar value disclosed or reported, so the R3 size test cannot be met: excluded.","50,000 MI450 GPUs from Q3 2026. No dollar value disclosed or reported: fails the $1B size test, so it is outside the main sample but enters robustness (b) (no size threshold)."
+2026-11-02,patch_pass2,K01,flags,,CONFOUND_EQUITY_OFFERING
+2026-11-02,patch_pass2,K01,coder_notes,day 0 = 9 Sep,day 0 = 9 Sep Nebius announced a share and convertible offering on 10 Sep 2025 (day +1).
+2026-11-02,patch_pass2,K14,flags,,CONFOUND_CONVERTIBLE_OFFERING
+2026-11-02,patch_pass2,K14,coder_notes,,Nebius launched a $3.75B convertible offering on 17 Mar 2026 (day +1).
+2026-11-02,patch_handcheck,E01,first_report_date,2023-01-23,2023-01-09
+2026-11-02,patch_handcheck,E01,report_timing,unknown,after_close
+2026-11-02,patch_handcheck,E01,first_report_source,Microsoft/OpenAI announcement,"Semafor report carried by Reuters, Mon 9 Jan 2023 (evening ET): Microsoft in talks to invest $10B at a $29B valuation"
+2026-11-02,patch_handcheck,E01,flags,TALKS_REPORTED_EARLIER,R6_RECODED
+2026-11-02,patch_handcheck,E01,coder_notes,talks reported ~9-10 Jan 2023 (Semafor/Bloomberg); see rule R6,"talks reported ~9-10 Jan 2023 (Semafor/Bloomberg); see rule R6 R6: specific terms reported on 9 Jan after the close, so day 0 = 10 Jan 2023; announcement 23 Jan 2023 is the robustness date."
+2026-11-02,patch_handcheck,E06,coder_notes,The Information reported talks early Nov 2024,"The Information reported talks early Nov 2024 R6 checked: The Information (7 Nov 2024) reported talks with no amount, so day 0 stays at the 22 Nov 2024 announcement."
+2026-11-02,patch_handcheck,E14,coder_notes,Bloomberg reported talks earlier (date to fix),"Bloomberg reported talks earlier (date to fix) R6 checked: Bloomberg (21 Oct 2025, after close) reported early-stage talks 'in the high tens of billions'; not close to agreement, so day 0 stays at the 23 Oct announcement (after close, day 0 = 24 Oct)."
+2026-11-02,patch_handcheck,E21,first_report_date,2026-02-27,2026-02-19
+2026-11-02,patch_handcheck,E21,report_timing,unknown,after_close
+2026-11-02,patch_handcheck,E21,first_report_source,OpenAI announcement (Fri),"Financial Times, Thu 19 Feb 2026 (evening ET): Nvidia close to finalising a $30B investment in OpenAI; Reuters own source 20 Feb"
+2026-11-02,patch_handcheck,E21,flags,TALKS_REPORTED_EARLIER;EARNINGS_NEARBY,R6_RECODED
+2026-11-02,patch_handcheck,E21,coder_notes,Reuters/CNBC reported 'close to finalising' 19-20 Feb; NVDA earnings 25 Feb after close,"Reuters/CNBC reported 'close to finalising' 19-20 Feb; NVDA earnings 25 Feb after close R6: day 0 = Fri 20 Feb 2026 (as stated in the preregistration); OpenAI announcement 27 Feb is the robustness date. NVDA earnings 25 Feb after close fall outside [-1,+1] of the new day 0."
+2026-11-02,patch_handcheck,E22,first_report_date,2026-02-27,2026-01-29
+2026-11-02,patch_handcheck,E22,first_report_source,OpenAI announcement (Fri),"Wall Street Journal, Thu 29 Jan 2026: Amazon in talks to invest up to $50B in OpenAI; Bloomberg and Reuters same day"
+2026-11-02,patch_handcheck,E22,flags,,TALKS_WITH_TERMS;R6_RECODED
+2026-11-02,patch_handcheck,E22,coder_notes,commercial leg C11 came first,commercial leg C11 came first R6/R11: talks with a specific amount count as day 0 (rule confirmed by Navid on 2 Nov 2026); announcement 27 Feb 2026 is the robustness date.
+2026-11-02,patch_handcheck,E16,supplier,Nokia,Nvidia
+2026-11-02,patch_handcheck,E16,supplier_ticker,NOK,NVDA
+2026-11-02,patch_handcheck,E16,buyer,Nvidia,Nokia
+2026-11-02,patch_handcheck,E16,buyer_ticker,NVDA,NOK
+2026-11-02,patch_handcheck,E16,financing_direction,buyer_finances_supplier,supplier_finances_buyer
+2026-11-02,patch_handcheck,E16,flags,DIRECTION_AMBIGUOUS,CONFOUND_NVDA_GTC
+2026-11-02,patch_handcheck,E16,coder_notes,both firms supply each other,"both firms supply each other Hand-check: the main commercial leg is Nvidia supplying ARC-Pro AI-RAN computers for Nokia's RAN portfolio (Bloomberg: Nvidia 'plans to supply the telecom company'); Nvidia only 'explores' Nokia data-center technology. So Nvidia is the supplier side and invests in its customer. Announced at GTC Washington, with other Nvidia news the same day."
+2026-11-02,patch_handcheck,E25,report_timing,unknown,pre_market
+2026-11-02,patch_handcheck,E25,coder_notes,,Nebius 6-K accepted 12:15 UTC (08:15 ET).
+2026-11-02,patch_handcheck,K14,report_timing,unknown,pre_market
+2026-11-02,patch_handcheck,K14,coder_notes,Nebius launched a $3.75B convertible offering on 17 Mar 2026 (day +1).,Nebius launched a $3.75B convertible offering on 17 Mar 2026 (day +1). Nebius 6-K accepted 10:18 UTC (06:18 ET).
+2026-11-02,patch_handcheck,E26,class,circular,ambiguous
+2026-11-02,patch_handcheck,E26,flags,DIRECTION_AMBIGUOUS,NO_CLEAR_COMMERCIAL_LEG
+2026-11-02,patch_handcheck,E26,coder_notes,,"Hand-check: the 8-K exhibit describes an ecosystem collaboration (Marvell XPUs and networking for joint customers via NVLink Fusion) with no purchase or supply commitment between the two firms, so Section 3 finds no commercial leg between the pair. Robustness only."
+2026-11-08,add_events_pass3,E44,NEW_ROW,,circular
+2026-11-08,add_events_pass3,E45,NEW_ROW,,circular
+2026-11-08,add_events_pass3,E46,NEW_ROW,,circular
+2026-11-08,add_events_pass3,E47,NEW_ROW,,circular
+2026-11-08,add_events_pass3,E48,NEW_ROW,,circular
+2026-11-08,add_events_pass3,E49,NEW_ROW,,circular
+2026-11-08,add_events_pass3,E50,NEW_ROW,,circular
+2026-11-08,add_events_pass3,E51,NEW_ROW,,circular
+2026-11-08,add_events_pass3,K33,NEW_ROW,,control
+2026-11-08,add_events_pass3,K34,NEW_ROW,,control
+2026-11-08,add_events_pass3,K35,NEW_ROW,,control
+2026-11-08,add_events_pass3,K36,NEW_ROW,,control
+2026-11-08,add_events_pass3,K37,NEW_ROW,,control
+2026-11-08,add_events_pass3,K38,NEW_ROW,,excluded
+2026-11-08,add_events_pass3,K39,NEW_ROW,,excluded
+2026-11-08,add_events_pass3,K40,NEW_ROW,,ambiguous
+2026-11-08,add_events_pass3,K41,NEW_ROW,,ambiguous
+2026-11-08,add_events_pass3,K42,NEW_ROW,,excluded
+2026-11-08,add_events_pass3,K43,NEW_ROW,,excluded
+2026-11-08,add_events_pass3,K44,NEW_ROW,,excluded
+2026-11-08,add_events_pass3,K45,NEW_ROW,,excluded
+2026-11-08,add_events_pass3,K46,NEW_ROW,,excluded
+2026-11-08,add_events_pass3,K47,NEW_ROW,,control
+2026-11-08,add_events_pass3,K38,coder_notes,"Excluded for consistency with K18/K19 (lease to a tenant whose obligations a third party, Google, backstops). Credit support was expected at announcement and signed 4 Nov. Decision to confirm with the author.","Excluded under R5 (third-party backstop), as K18/K19: Google signed credit support for Anthropic's lease on 4 Nov 2026, and the 6 Jul release already described the lease as backed by investment-grade credit support."
+2026-11-08,add_events_pass3,K38,coder_notes,"Excluded under R5 (third-party backstop), as K18/K19: Google signed credit support for Anthropic's lease on 4 Nov 2026, and the 6 Jul release already described the lease as backed by investment-grade credit support.","Excluded under R5 (third-party backstop), as K18/K19: TeraWulf's Q2 2026 materials (Aug) said the lease would carry investment-grade credit support, and Google signed it on 4 Nov 2026. Whether the 6 Jul release itself mentioned it was not checked; if the backstop is treated as unknown on day 0, the event would be a control (robustness)."
+2026-11-13,second_pass,E29,first_report_date,2026-06-09,2026-05-28
+2026-11-13,second_pass,E29,report_timing,unknown,after_close
+2026-11-13,second_pass,E29,first_report_source,Broadcom/Apollo/Blackstone joint release (AI XPV Platform); Broadcom deficiency guarantee reported ~mid-June,"Bloomberg Thu 28 May 2026 21:00 UTC (17:00 ET): Apollo/Blackstone ~$36B debt to buy TPUs leased to Anthropic, Broadcom backstopping the largest portions; Reuters same evening. Official release 9 Jun 2026"
+2026-11-13,second_pass,E29,flags,GUARANTEE_DISCLOSED_LATER,TALKS_WITH_TERMS;SECOND_PASS_RECODED
+2026-11-13,second_pass,E29,coder_notes,platform sponsored by Broadcom to finance chips for its customer Anthropic; Bloomberg reported financing being shopped in May (no Broadcom role); check AVGO earnings date in June,"platform sponsored by Broadcom to finance chips for its customer Anthropic; Bloomberg reported financing being shopped in May (no Broadcom role); check AVGO earnings date in June | Second pass: the 28 May Bloomberg report already named Broadcom's backstop and the amount, so it is day 0 (R11); the earlier note that the May reports gave Broadcom no role referred to the 8 May report only."
+2026-11-13,second_pass,E34,first_report_date,2026-10-26,2026-08-20
+2026-11-13,second_pass,E34,first_report_source,"Lead Financial Partners release (BofA, Blackstone, Citi, Morgan Stanley), Mon 26 Oct 2026","Bloomberg Thu 20 Aug 2026: Broadcom in talks with lenders to raise more than $60B for an AI chip financing benefiting Anthropic, Broadcom to guarantee part of the senior tranche; Reuters same day. Lead Financial Partners release ($63B) 26 Oct 2026"
+2026-11-13,second_pass,E34,flags,SAME_DAY_AVGO,TALKS_WITH_TERMS;SECOND_PASS_RECODED
+2026-11-13,second_pass,E34,coder_notes,first-lien ~ $43.5B with Broadcom residual value support; Anthropic S-1 same day; merge with E35 for AVGO,"first-lien ~ $43.5B with Broadcom residual value support; Anthropic S-1 same day; merge with E35 for AVGO | Second pass: talks report naming the pair, Broadcom's guarantee and an amount counts as day 0 (R11); 26 Oct is the robustness date. No longer the same AVGO day as E35."
+2026-11-13,second_pass,K02,first_report_date,2025-09-10,2025-07-02
+2026-11-13,second_pass,K02,report_timing,pre_market,intraday
+2026-11-13,second_pass,K02,first_report_source,Wall Street Journal,"Bloomberg Wed 2 Jul 2025 (during trading): OpenAI to rent ~4.5 GW from Oracle, at least part of Oracle's undisclosed $30B-a-year contract (8-K 30 Jun 2025, customer unnamed); FT same day. WSJ $300B report 10 Sep 2025; OpenAI/Oracle announcement 22 Jul 2025"
+2026-11-13,second_pass,K02,announce_date,2025-09-10,2025-07-22
+2026-11-13,second_pass,K02,flags,EARNINGS_NEARBY;JV_LINKED_PAIR,JV_LINKED_PAIR;SECOND_PASS_RECODED;VALUE_EST
+2026-11-13,second_pass,K02,coder_notes,Oracle results 9 Sep after close -> excluded,"Oracle results 9 Sep after close -> excluded | Second pass: first report naming the pair with terms is Bloomberg 2 Jul 2025, not the 10 Sep WSJ report. Class stays control: Section 3 of the preregistration names this deal as its control example (no financing link between Oracle and OpenAI outside the Stargate JV)."
+2026-11-13,second_pass,E42,first_report_date,2025-08-28,2025-08-29
+2026-11-13,second_pass,E42,report_timing,unknown,pre_market
+2026-11-13,second_pass,E42,first_report_source,Applied Digital 8-K dated 28 Aug 2025 (Building 4 lease and warrant); release 28/29 Aug,"Applied Digital 8-K (Items 1.01, 3.02) accepted 29 Aug 2025 08:00 ET; release same morning"
+2026-11-13,second_pass,E42,flags,FOLLOW_ON,FOLLOW_ON;SECOND_PASS_RECODED
+2026-11-13,second_pass,E42,coder_notes,"Supplier gives the buyer equity warrants with the lease, the same structure as AMD-OpenAI (E12).","Supplier gives the buyer equity warrants with the lease, the same structure as AMD-OpenAI (E12). | Second pass: EDGAR acceptance time 12:00:29 UTC on 29 Aug 2025."
+2026-11-13,second_pass,K10,report_timing,unknown,pre_market
+2026-11-13,second_pass,K10,coder_notes,"The 8-K filed 2 Jun 2025 discloses a warrant issued to CoreWeave with the two leases (ex. 4.1), so the event is circular under R2. Event id kept for the audit trail.","The 8-K filed 2 Jun 2025 discloses a warrant issued to CoreWeave with the two leases (ex. 4.1), so the event is circular under R2. Event id kept for the audit trail. | Second pass: 8-K accepted 2 Jun 2025 08:00 ET (EDGAR). Class stays circular: the 8-K discloses the warrant to CoreWeave (ex. 4.1), which the second coder did not find."
+2026-11-13,second_pass,E43,report_timing,after_close,intraday
+2026-11-13,second_pass,E43,coder_notes,"Section 3 counts a financing leg only if reported within 24 months of the commercial leg; Google's 2015 SpaceX stake is older, so this is a control deal (event id kept for the audit trail). SpaceX was not yet listed on the event date, so only the GOOGL firm-event exists. Robustness: drop.","Section 3 counts a financing leg only if reported within 24 months of the commercial leg; Google's 2015 SpaceX stake is older, so this is a control deal (event id kept for the audit trail). SpaceX was not yet listed on the event date, so only the GOOGL firm-event exists. Robustness: drop. | Second pass: Reuters story on the SpaceX filing at 14:53 ET per the second coder (earlier than the Bloomberg 16:02 ET time used before); day 0 becomes 5 Jun."
+2026-11-13,second_pass,E51,report_timing,unknown,pre_market
+2026-11-13,second_pass,E51,coder_notes,Expansion first public in the S-1. Increment coded as the commercial value. Many other S-1 facts came out the same day: robustness drop.,Expansion first public in the S-1. Increment coded as the commercial value. Many other S-1 facts came out the same day: robustness drop. | Second pass: S-1 accepted by EDGAR 26 Oct 2026 09:00 ET.
+2026-11-13,second_pass,K37,report_timing,unknown,pre_market
+2026-11-13,second_pass,K37,coder_notes,"Expansion first public in the S-1 (increment about $75B, cancellable on 90 days' notice). The May 2026 original is K17 (excluded, SpaceX not yet listed).","Expansion first public in the S-1 (increment about $75B, cancellable on 90 days' notice). The May 2026 original is K17 (excluded, SpaceX not yet listed). | Second pass: S-1 accepted by EDGAR 26 Oct 2026 09:00 ET."
+2026-11-13,second_pass,K36,report_timing,unknown,intraday
+2026-11-13,second_pass,K36,coder_notes,"No value (R9). Same day: guidance raise and $3.9B Modular acquisition, so the QCOM firm-event is confounded; robustness drop.","No value (R9). Same day: guidance raise and $3.9B Modular acquisition, so the QCOM firm-event is confounded; robustness drop. | Second pass: Qualcomm/Meta Business Wire release during the afternoon Investor Day session (~15:03 ET)."
+2026-11-13,second_pass,E16,class,circular,ambiguous
+2026-11-13,second_pass,E16,flags,CONFOUND_NVDA_GTC,CONFOUND_NVDA_GTC;NO_CLEAR_COMMERCIAL_LEG;SECOND_PASS_RECODED
+2026-11-13,second_pass,E16,coder_notes,"both firms supply each other Hand-check: the main commercial leg is Nvidia supplying ARC-Pro AI-RAN computers for Nokia's RAN portfolio (Bloomberg: Nvidia 'plans to supply the telecom company'); Nvidia only 'explores' Nokia data-center technology. So Nvidia is the supplier side and invests in its customer. Announced at GTC Washington, with other Nvidia news the same day.","both firms supply each other Hand-check: the main commercial leg is Nvidia supplying ARC-Pro AI-RAN computers for Nokia's RAN portfolio (Bloomberg: Nvidia 'plans to supply the telecom company'); Nvidia only 'explores' Nokia data-center technology. So Nvidia is the supplier side and invests in its customer. Announced at GTC Washington, with other Nvidia news the same day. | Second pass: R15: the announcement states a technology partnership or platform access, not that one party will buy, lease or rent the other's products or capacity; same treatment as E26. Robustness: code as circular."
+2026-11-13,second_pass,E18,class,circular,ambiguous
+2026-11-13,second_pass,E18,flags,BUYER_INVESTS_IN_SUPPLIER,BUYER_INVESTS_IN_SUPPLIER;NO_CLEAR_COMMERCIAL_LEG;SECOND_PASS_RECODED
+2026-11-13,second_pass,E18,coder_notes,Nvidia (customer of Synopsys) buys $2B SNPS stock at $414.79 with multi-year engineering partnership.,"Nvidia (customer of Synopsys) buys $2B SNPS stock at $414.79 with multi-year engineering partnership. | Second pass: R15: the announcement states a technology partnership or platform access, not that one party will buy, lease or rent the other's products or capacity; same treatment as E26. Robustness: code as circular."
+2026-11-13,second_pass,E32,class,circular,ambiguous
+2026-11-13,second_pass,E32,flags,SAME_DAY_NVDA,SAME_DAY_NVDA;NO_CLEAR_COMMERCIAL_LEG;SECOND_PASS_RECODED
+2026-11-13,second_pass,E32,coder_notes,merge with E31 for NVDA,"merge with E31 for NVDA | Second pass: R15: the announcement states a technology partnership or platform access, not that one party will buy, lease or rent the other's products or capacity; same treatment as E26. Robustness: code as circular."
+2026-11-13,second_pass,K38,class,excluded,ambiguous
+2026-11-13,second_pass,K38,flags,ADDED_PASS3;THIRD_PARTY_BACKSTOP,ADDED_PASS3;CREDIT_SUPPORT_PROVIDER_UNNAMED;SECOND_PASS_RECODED
+2026-11-13,second_pass,K38,coder_notes,"Excluded under R5 (third-party backstop), as K18/K19: TeraWulf's Q2 2026 materials (Aug) said the lease would carry investment-grade credit support, and Google signed it on 4 Nov 2026. Whether the 6 Jul release itself mentioned it was not checked; if the backstop is treated as unknown on day 0, the event would be a control (robustness).","Excluded under R5 (third-party backstop), as K18/K19: TeraWulf's Q2 2026 materials (Aug) said the lease would carry investment-grade credit support, and Google signed it on 4 Nov 2026. Whether the 6 Jul release itself mentioned it was not checked; if the backstop is treated as unknown on day 0, the event would be a control (robustness). | Second pass: on day 0 the release said only that the lease would get investment-grade credit support, without naming the provider; under R2 the R5 exclusion cannot be applied on day-0 information, so the event is ambiguous (R12 logic). Google was named on 4 Nov 2026."
+2026-11-13,second_pass,E13,flags,,SPV_LOOK_THROUGH
+2026-11-13,second_pass,E13,coder_notes,day 0 = 8 Oct 2025,"day 0 = 8 Oct 2025 | Second pass: kept circular: Nvidia invested directly in xAI (Series C, announced 23 Dec 2024, within 24 months); the chips reach xAI through a lease SPV, treated by look-through as in E29."
+2026-11-13,second_pass,E07,coder_notes,,"Second pass: kept circular under R1/R2: the event is a new financing leg and the pair already had a commercial leg (Google Cloud contract, 2023, within 24 months)."
+2026-11-13,second_pass,E28,flags,,TWO_WAY_COMMERCIAL
+2026-11-13,second_pass,E28,coder_notes,,"Second pass: second coder made IREN the supplier (Nvidia buys ~$3.4B of IREN cloud capacity). Kept Nvidia as supplier (IREN deploys Nvidia DSX systems, as E19/E25); the IREN firm-event is earnings-excluded either way."
+2026-11-13,second_pass,K47,flags,ADDED_PASS3;BUYER_PRIVATE,ADDED_PASS3;BUYER_PRIVATE;BANK_LC_CREDIT_SUPPORT
+2026-11-13,second_pass,K47,coder_notes,"Volta's end customer is reported to be Anthropic (K45). No financing leg between Bitdeer and Volta. BTDR results 10 Aug (6-K, hand-checked): outside the window.","Volta's end customer is reported to be Anthropic (K45). No financing leg between Bitdeer and Volta. BTDR results 10 Aug (6-K, hand-checked): outside the window. | Second pass: Volta's obligations carry ~$1.3B of bank letters of credit; ordinary bank credit support is not a backstop leg under R16, so the class stays control."
+2026-11-13,second_pass,E46,supplier,Alphabet (Google); Broadcom,Alphabet (Google)
+2026-11-13,second_pass,E46,supplier_ticker,GOOGL;AVGO,GOOGL
+2026-11-13,second_pass,E46,financing_leg,"Google: existing equity (E07 Jan 2025, E14 Oct 2025, within 24 months). Broadcom: deficiency guarantee on the TPU leasing SPV (E29, reported Jun 2026) and convertible notes (E41)","Google: existing equity in Anthropic (E07 Jan 2025, Feb 2026 round), within 24 months"
+2026-11-13,second_pass,E46,flags,ADDED_PASS3;VALUE_EST;LATER_FINANCING_LEG_AVGO;SAME_DAY_AVGO,ADDED_PASS3;VALUE_EST;SECOND_PASS_RECODED
+2026-11-13,second_pass,E46,coder_notes,"Missed in passes 1-2. Value not disclosed ('multiple gigawatts'); coded 10 as in E14 (R3). GOOGL is circular through its existing stake; AVGO only through the later guarantee (E29), which Section 3 counts because it was reported within 24 months - flag allows dropping it. Same AVGO day as K33 (R7 merge).","Missed in passes 1-2. Value not disclosed ('multiple gigawatts'); coded 10 as in E14 (R3). GOOGL is circular through its existing stake; AVGO only through the later guarantee (E29), which Section 3 counts because it was reported within 24 months - flag allows dropping it. Same AVGO day as K33 (R7 merge). | Second pass: split: the Broadcom-Anthropic pair had no financing leg public on 6 Apr 2026, so under R2 (backward-looking, as K06) it is a control event, now K48. The later Broadcom legs (E29, E41) are their own circular events."
+2026-11-13,second_pass,K48,NEW_ROW,,control
+2026-11-13,sweep_nov13,E52,NEW_ROW,,circular
+2026-11-13,sweep_nov13,X09,news_candidate,pending,exclude
+2026-11-13,sweep_nov13,X15,news_candidate,pending,exclude
+2026-11-23,sweep_nov23,E53,NEW_ROW,,circular
+2026-11-23,sweep_nov23,E54,NEW_ROW,,circular
+2026-11-23,sweep_nov23,E55,NEW_ROW,,circular
+2026-11-23,sweep_nov23,K49,NEW_ROW,,ambiguous
+2026-11-23,sweep_nov23,K50,NEW_ROW,,ambiguous
+2026-11-23,sweep_nov23,E45,coder_notes,,IPO placement noted as acceleration
+2026-11-23,sweep_nov23,E30,coder_notes,,IPO placement noted as acceleration
+2026-11-23,sweep_nov23,X18,news_candidate,,include_if_no_earnings
+2026-11-23,sweep_nov23,X19,news_candidate,,include_if_no_earnings
+2026-11-23,sweep_nov23,X20,news_candidate,,exclude
+2026-11-23,sweep_nov23,X21,news_candidate,,exclude
+2026-11-30,sweep_nov30,E54,report_timing,unknown,pre_or_intraday
+2026-11-30,sweep_nov30,E55,report_timing,unknown,pre_or_intraday
+2026-11-30,sweep_nov30,K49,report_timing,unknown,pre_or_intraday
+2026-11-30,sweep_nov30,K50,report_timing,unknown,pre_or_intraday
+2026-11-30,sweep_nov30,E55,coder_notes,,filing wording checked
+2026-11-30,sweep_nov30,E30,coder_notes,,acceleration claim unconfirmed in filing cover
+2026-11-30,sweep_nov30,K51,NEW_ROW,,excluded
+2026-11-30,sweep_nov30,X22,news_candidate,,exclude
+2026-11-30,sweep_nov30,X23,news_candidate,,exclude
+2026-11-30,sweep_nov30,X24,news_candidate,,exclude
+2026-12-02,author_calls,E55,author_confirmed,,kept circular (new money; the filing ties only Google's purc
+2026-12-02,author_calls,E53,author_confirmed,,kept circular; commercial leg via E17 accepted (robustness w
+2026-12-02,author_calls,E30,author_confirmed,,AMD's $2.5B placement kept as part of the earlier $5B commit
+2026-12-02,author_calls,X15,author_confirmed,,exclude
+2026-12-02,author_calls,X18,author_confirmed,,include
+2026-12-02,author_calls,X19,author_confirmed,,include (earnings drop)

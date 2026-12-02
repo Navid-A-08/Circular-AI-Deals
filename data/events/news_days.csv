@@ -1,0 +1,11 @@
+candidate_id,news_day,outlet,specific_arrangement,earnings_conflict,status,note
+N01,2025-12-17,Financial Times (Reuters confirmation),Oracle/Related Digital Saline Township (Michigan) data center for OpenAI: $10B financing,,news_day,
+N02,2026-02-02,Wall Street Journal (Reuters 30 Jan; Bloomberg 00:35 UTC 31 Jan),Nvidia letter of intent to invest up to $100B in OpenAI,,news_day,
+N03,2026-07-27,Wall Street Journal (Bloomberg 03:46 UTC 27 Jul; Reuters),Nvidia guarantee for OpenAI's lease of the SoftBank/SB Energy Ohio campus,,news_day,OVERLAPS_DEAL_EVENT
+N04,2026-08-17,Wall Street Journal (Reuters 16:43 PDT 14 Aug),Nvidia guarantee for OpenAI's Ohio lease,,news_day,OVERLAPS_DEAL_EVENT
+N05,2026-10-08,Bloomberg (10:20 UTC); CNBC same day,Firmus Grid IPO (Nvidia-backed AI data center operator),,news_day,
+N06,2026-10-19,Bloomberg,Nscale IPO (Nvidia-backed AI cloud),,news_day,
+N07,2026-10-29,Bloomberg,Morgan Stanley-led $15B bridge loan for the Nexus/Anthropic Hubbard (Texas) campus backed by Google guarantees,AMZN;GOOGL;MSFT,drop_earnings,
+N08,2026-10-30,Financial Times (WSJ: about $11B raised),OpenAI funding round,AMZN,drop_earnings,
+X18,2026-11-16,Bloomberg (10:04 CET = 04:04 ET),$488M syndicated loan for Epoch Digital's Malaysian data center (Actis-backed; capacity for ByteDance),,news_day,
+X19,2026-11-17,Bloomberg (before 12:03 ET),$480M loan for Aolani Cloud (Singapore) to buy Nvidia GPUs for a Malaysian data center serving ByteDance,NVDA,drop_earnings,
